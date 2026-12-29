@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebase Studio</title>
+<meta name="claude:search" content="Studio website for Rebase Studio, which designs and builds company websites, online stores and digital menus. It shows the services, client projects and concept projects with live links, the work steps, and WhatsApp, Instagram and Facebook contact links. Violet, yellow and white, heavily animated, Arabic with an English switch.">
+<meta name="description" content="Rebase Studio: تصميم وتطوير مواقع شركات ومتاجر إلكترونية ومنيوهات رقمية بالعربي والإنجليزي.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- ===== Logo (used everywhere with <use href="#rb">) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="rbBody" gradientUnits="userSpaceOnUse" x1="345" y1="330" x2="650" y2="600"><stop stop-color="#11182A"/><stop offset=".45" stop-color="#1A295A"/><stop offset="1" stop-color="#213B8F"/></linearGradient>
+    <linearGradient id="rbFold" gradientUnits="userSpaceOnUse" x1="620" y1="455" x2="687" y2="515"><stop stop-color="#1896D3"/><stop offset="1" stop-color="#14A9CA"/></linearGradient>
+    <symbol id="rb" viewBox="331 310 362 299">
+      <path d="M337 316H434A93 92 0 0 1 527 408C527 454 495 490 452 497L500 566H601A47 46 0 0 0 648 520C648 493 627 474 597 474C642 474 678 492 687 525C685 570 650 603 601 603H480L427 529C415 500 421 470 444 463C470 459 489 437 489 408A55 55 0 0 0 434 353H376V603H337Z" fill="var(--rb,url(#rbBody))"/><path d="M492 316H585A85 79 0 0 1 670 395C670 419 658 439 640 451C628 466 613 474 597 474H521C529 463 536 451 539 438H585A46 43 0 0 0 631 395A46 42 0 0 0 585 353H529C520 338 507 325 492 316Z" fill="var(--rb,url(#rbBody))"/>
+      <path d="M380 463H444C421 470 415 500 427 529Z" fill="var(--rb1,#09B1D0)"/><path d="M640 451C668 460 687 487 687 525C678 492 642 474 597 474C613 474 628 466 640 451Z" fill="var(--rb2,url(#rbFold))"/>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15L2 22l5.13-1.5A9.93 9.93 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.04.9.9-2.96-.2-.31a8.2 8.2 0 1 1 6.82 3.7Zm4.5-6.13c-.25-.13-1.46-.72-1.69-.8-.22-.08-.39-.13-.55.12-.17.25-.63.8-.78.97-.14.16-.28.18-.53.06-1.46-.73-2.41-1.3-3.37-2.95-.26-.44.25-.4.73-1.36.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.66.3-.22.26-.86.85-.86 2.06 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.24 3.74 1.57.68 2.19.74 2.98.62.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/></g><circle cx="17.3" cy="6.7" r="1.25" fill="currentColor"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.6 21v-8.1h2.72l.41-3.16H13.6V7.72c0-.91.25-1.54 1.57-1.54h1.67V3.36A22.6 22.6 0 0 0 14.4 3.23c-2.42 0-4.07 1.48-4.07 4.18v2.33H7.6v3.16h2.73V21h3.27Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===== Opening curtain ===== -->
+<div class="intro" id="intro" aria-hidden="true">
+  <i></i><i></i><i></i>
+  <div class="intro-logo">
+    <svg viewBox="331 310 362 299"><path class="b1" d="M337 316H434A93 92 0 0 1 527 408C527 454 495 490 452 497L500 566H601A47 46 0 0 0 648 520C648 493 627 474 597 474C642 474 678 492 687 525C685 570 650 603 601 603H480L427 529C415 500 421 470 444 463C470 459 489 437 489 408A55 55 0 0 0 434 353H376V603H337Z" fill="url(#rbBody)"/><path class="b2" d="M492 316H585A85 79 0 0 1 670 395C670 419 658 439 640 451C628 466 613 474 597 474H521C529 463 536 451 539 438H585A46 43 0 0 0 631 395A46 42 0 0 0 585 353H529C520 338 507 325 492 316Z" fill="url(#rbBody)"/><path class="f1" d="M380 463H444C421 470 415 500 427 529Z" fill="#09B1D0"/><path class="f2" d="M640 451C668 460 687 487 687 525C678 492 642 474 597 474C613 474 628 466 640 451Z" fill="url(#rbFold)"/></svg>
+    <span dir="ltr"><b>Rebase</b> Studio</span>
+  </div>
+</div>
+
+<a class="skip" href="#work" data-en="Skip to projects">روح للأعمال</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" dir="ltr" aria-label="Rebase Studio"><svg><use href="#rb"/></svg><span><b>Rebase</b> Studio</span></a>
+  <nav id="menu">
+    <a href="#services" data-en="Services">الخدمات</a>
+    <a href="#work" data-en="Work">الأعمال</a>
+    <a href="#steps" data-en="How it works">خطوات الشغل</a>
+    <a href="#contact" data-en="Contact">تواصل</a>
+  </nav>
+  <button class="lang" type="button" data-lang aria-label="Switch to English">EN</button>
+  <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <span class="bar" id="bar"></span>
+</header>
+
+<main id="top">
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="hero">
+  <div class="planes" aria-hidden="true"><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i></div>
+  <div class="hero-in wrap">
+    <div class="hero-text">
+      <h1 data-split data-en="From an idea in your head to a live website">من فكرة في دماغك لموقع شغّال</h1>
+      <p class="lead late" data-en="Rebase Studio designs and builds company websites and online stores from scratch, in Arabic and English, made for the phone first.">Rebase Studio بتصمم وتبرمج مواقع شركات ومتاجر إلكترونية من الصفر، بالعربي والإنجليزي، ومظبوطة على الموبايل.</p>
+      <div class="btns late">
+        <a class="btn" data-wa href="#"><svg><use href="#i-wa"/></svg><span data-en="Start your project">ابدأ مشروعك</span></a>
+        <a class="btn line" href="#work"><span data-en="See the work">شوف الأعمال</span></a>
+      </div>
+    </div>
+    <div class="stage" id="stage" dir="ltr">
+      <div class="rig" id="rig">
+        <div class="browser big">
+          <div class="chrome"><i></i><i></i><i></i><span id="heroName">Head Spa by Marwa</span></div>
+          <div class="screen sweep" id="heroD"></div>
+        </div>
+        <div class="phone big"><div class="screen sweep" id="heroM"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div class="track" id="ribbon"></div></div>
+
+<!-- ===== Services ===== -->
+<section class="services wrap" id="services">
+  <h2 data-split data-en="What we can build for you">نقدر نعملك إيه</h2>
+  <div class="stack">
+
+    <article class="svc s1">
+      <div class="txt"><h3 data-en="Company and business websites">مواقع شركات وأنشطة</h3>
+        <p data-en="A site that introduces your business: who you are, what you offer, photos, location, and a button that takes the customer straight to WhatsApp.">موقع يعرّف الناس بشغلك: إنت مين، بتقدم إيه، صورك ومكانك، وزرار يوصّل العميل للواتساب على طول.</p></div>
+      <div class="art a-site" dir="ltr"><div class="browser"><div class="chrome"><i></i><i></i><i></i></div><div class="screen roll"><img src="img/spa-d0.webp" alt="" loading="lazy"><img src="img/spa-d1.webp" alt="" loading="lazy"><img src="img/spa-d2.webp" alt="" loading="lazy"></div></div></div>
+    </article>
+
+    <article class="svc s2">
+      <div class="txt"><h3 data-en="Online stores">متاجر إلكترونية</h3>
+        <p data-en="Products with their shades and colours, a cart, and checkout without creating an account. Cash on delivery, InstaPay or Vodafone Cash.">منتجات بألوانها ودرجاتها، سلة مشتريات، والعميل يطلب من غير ما يعمل حساب. دفع عند الاستلام أو إنستاباي أو فودافون كاش.</p></div>
+      <div class="art a-store" dir="ltr"><div class="phone"><div class="screen"><img src="img/flora-m1.webp" alt="" loading="lazy"></div></div><div class="cart"><svg viewBox="0 0 24 24"><path d="M3 4h2.4l2.2 10.6a1.6 1.6 0 0 0 1.6 1.3h7.7a1.6 1.6 0 0 0 1.6-1.2L20.4 8H6.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/></svg><b><span>1</span><span>2</span><span>3</span></b></div><i class="drop d1"></i><i class="drop d2"></i><i class="drop d3"></i></div>
+    </article>
+
+    <article class="svc s3">
+      <div class="txt"><h3 data-en="A dashboard you run yourself">لوحة تحكم في إيدك</h3>
+        <p data-en="Add products, categories and prices, follow orders and change their status, all from a private login. No need to come back to a developer.">ضيف منتجات وأقسام وأسعار، وتابع الطلبات وغيّر حالتها، كله من تسجيل دخول خاص بيك ومن غير ما ترجع لمبرمج.</p></div>
+      <div class="art a-dash"><div class="panel"><div class="bars" dir="ltr"><i style="--h:42%"></i><i style="--h:66%"></i><i style="--h:50%"></i><i style="--h:82%"></i><i style="--h:70%"></i><i style="--h:96%"></i></div>
+        <ul><li><span data-en="New order">طلب جديد</span><em data-en="Preparing">بيتجهز</em></li><li><span data-en="Order out">طلب خرج</span><em data-en="On the way">في الطريق</em></li><li><span data-en="Order done">طلب وصل</span><em data-en="Delivered">تم التسليم</em></li></ul></div></div>
+    </article>
+
+    <article class="svc s4">
+      <div class="txt"><h3 data-en="Digital menus">منيوهات رقمية</h3>
+        <p data-en="The guest scans the code and the menu opens on their phone. Even the opening can be an idea, like our Tal'a menu that opens as an elevator.">الزبون يفتح المنيو من موبايله. وحتى الفتحة نفسها ممكن تبقى فكرة، زي منيو «طلعة» اللي بيفتح كأنه أسانسير.</p></div>
+      <div class="art a-menu" dir="ltr"><div class="phone"><div class="screen"><img src="img/talaa-m1.webp" alt="" loading="lazy"><div class="door l"></div><div class="door r"></div></div></div></div>
+    </article>
+
+    <article class="svc s5">
+      <div class="txt"><h3 data-en="Landing pages">صفحات هبوط</h3>
+        <p data-en="One page for a product or service, where the visitor orders or messages you right away.">صفحة واحدة لمنتج أو خدمة، الزائر يطلب منها أو يبعتلك على طول.</p></div>
+      <div class="art a-land" dir="ltr"><div class="sheet"><i class="h"></i><i class="t"></i><i class="t s"></i><div class="cta"><i></i></div><div class="tri"><i></i><i></i><i></i></div></div><svg class="cur" viewBox="0 0 24 24"><path d="M5 2l14 11h-7l4 8-3 1.4-4-8L5 19Z" fill="#11182A" stroke="#fff" stroke-width="1.4"/></svg></div>
+    </article>
+
+    <article class="svc s6">
+      <div class="txt"><h3 data-en="Arabic and English">عربي وإنجليزي</h3>
+        <p data-en="The whole site flips, layout included, not just the words. Drag the switch and try it on this very site.">الموقع كله بيتقلب، بالتنسيق والاتجاه مش الكلام بس. اسحب الزرار وجرّبها على الموقع ده نفسه.</p></div>
+      <div class="art a-lang"><div class="mini" aria-hidden="true"><div class="m1"><b></b><i></i><i></i><i></i></div><div class="m2"><div><b data-en="Welcome">أهلاً بيك</b><i></i><i></i><em data-en="Book now">احجز دلوقتي</em></div><span></span></div></div>
+        <button type="button" class="flip" id="flip" role="switch" aria-checked="false" aria-label="English"><span>عربي</span><span>English</span><i></i></button></div>
+    </article>
+  </div>
+  <p class="plus" data-en="Every website comes with a mobile layout, a WhatsApp button, your social media links, and publishing online.">مع كل موقع: تصميم مظبوط على الموبايل، زرار واتساب، ربط صفحات السوشيال ميديا، ورفع الموقع على الإنترنت.</p>
+</section>
+
+<!-- ===== Work ===== -->
+<section class="work" id="work">
+  <div class="wrap">
+    <h2 data-split data-en="Our work">أعمالنا</h2>
+    <div class="tabs" role="group" id="tabs" aria-label="تصنيف الأعمال">
+      <button type="button" aria-pressed="true" data-f="all" data-en="All">الكل</button>
+      <button type="button" aria-pressed="false" data-f="client" data-en="Client work">أعمال عملاء</button>
+      <button type="button" aria-pressed="false" data-f="concept" data-en="Concept work">أعمال تجريبية</button>
+      <i id="pill"></i>
+    </div>
+  </div>
+
+  <div class="group" data-g="client">
+    <div class="wrap ghead"><h3 data-en="Client work">أعمال عملاء</h3><p data-en="Websites we designed and built for real businesses.">مواقع صممناها ونفذناها لأنشطة حقيقية.</p></div>
+    <div id="clients"></div>
+  </div>
+
+  <div class="group" data-g="concept">
+    <div class="wrap ghead"><h3 data-en="Concept work">أعمال تجريبية</h3><p data-en="Our own ideas, built all the way so you can open and try them.">أفكار من عندنا، متنفذة بالكامل وتقدر تفتحها وتجربها.</p></div>
+    <div class="grid wrap" id="concepts"></div>
+  </div>
+</section>
+
+<!-- ===== Steps ===== -->
+<section class="steps" id="steps">
+  <div class="wrap">
+    <h2 data-split data-en="How we get to launch">إزاي بنوصل للتسليم</h2>
+    <ol id="stepList">
+      <li><h3 data-en="Agree">الاتفاق</h3><p data-en="We understand your business and settle what the site needs.">نفهم شغلك ونحدد الموقع محتاج إيه بالظبط.</p></li>
+      <li><h3 data-en="Content">المحتوى</h3><p data-en="You send the logo, photos, text and prices.">تبعت اللوجو والصور والكلام والأسعار.</p></li>
+      <li><h3 data-en="Design">التصميم</h3><p data-en="You see the home page and approve its look first.">تشوف شكل الصفحة الرئيسية وتوافق عليه الأول.</p></li>
+      <li><h3 data-en="Build">التنفيذ</h3><p data-en="We build the rest and send you a link to try.">نبني باقي الصفحات ونبعتلك لينك تجربه بنفسك.</p></li>
+      <li><h3 data-en="Edits">التعديلات</h3><p data-en="You send your notes in one list and we apply them.">تبعت ملاحظاتك في قايمة واحدة وننفذها.</p></li>
+      <li><h3 data-en="Launch">التسليم</h3><p data-en="The site goes live, ready for your customers.">الموقع ينزل على الإنترنت ويبقى جاهز لعملائك.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== Call to action ===== -->
+<section class="cta-end" id="contact">
+  <i class="dome" aria-hidden="true"></i>
+  <div class="wrap">
+    <h2 data-split data-en="Need a website for your business?">محتاج موقع لشغلك؟</h2>
+    <p data-en="Tell us what you do and we will suggest what suits you.">احكيلنا شغلك إيه، ونقترح عليك اللي يناسبك.</p>
+    <a class="btn white" data-wa href="#"><svg><use href="#i-wa"/></svg><span data-en="Send us a message">ابعتلنا رسالة</span></a>
+    <div class="trio" dir="ltr" aria-hidden="true">
+      <div class="phone"><div class="screen"><img src="img/flora-m0.webp" alt="" loading="lazy"></div></div>
+      <div class="phone"><div class="screen"><img src="img/spa-m0.webp" alt="" loading="lazy"></div></div>
+      <div class="phone"><div class="screen"><img src="img/travel-m0.webp" alt="" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="ftop">
+      <a class="brand inv" href="#top" dir="ltr" aria-label="Rebase Studio"><svg><use href="#rb"/></svg><span><b>Rebase</b> Studio</span></a>
+      <ul class="social">
+        <li><a data-link="facebook" href="#" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg><span data-en="Facebook">فيس بوك</span></a></li>
+        <li><a data-wa href="#"><svg><use href="#i-wa"/></svg><span data-en="WhatsApp">واتساب</span></a></li>
+        <li><a data-link="instagram" href="#" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span data-en="Instagram">انستجرام</span></a></li>
+      </ul>
+    </div>
+    <div class="fend"><span dir="ltr">© 2026 Rebase Studio</span></div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

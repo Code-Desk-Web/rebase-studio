@@ -1,0 +1,21 @@
+/* ألوان الموقع: بنفسجي وأصفر. غيّري الأكواد هنا بس والموقع كله يتغيّر
+   main = البنفسجي الأساسي ، a و pop = الأصفر ، b = بنفسجي فاتح ، dk = البنفسجي الغامق ، ta و tb = الخلفيات الفاتحة */
+:root{--a:#FFD84D;--on-a:#22104F;--b:#DCD0FF;--main:#5B2BE0;--main2:#7247EC;--dk:#22104F;--pop:#FFD84D;--on-pop:#22104F;--ta:#FFF8DC;--tb:#F1ECFF}
+:root{--navy:var(--dk);--deep:var(--main);--royal:var(--main);--blue:var(--b);--cyan:var(--a);--mist:var(--ta);--sky:var(--b);--ink:var(--dk);--soft:color-mix(in srgb,var(--dk) 72%,#fff)}
+:focus-visible{outline-color:var(--main)}
+.nav nav a::after{background:var(--a)}.bar{background:linear-gradient(90deg,var(--main),var(--pop))}
+.p1{background:var(--ta)}.p2{background:linear-gradient(150deg,var(--main2),var(--main) 60%)}.p3,.p4{background:var(--a)}
+.wire{background:#fff}.wire g{stroke:var(--main);opacity:.55}
+.chrome{color:#fff}.chrome i:nth-child(2){background:var(--b)}
+.ribbon{background:var(--a);color:var(--on-a);--rb:var(--on-a);--rb1:var(--main);--rb2:var(--main)}
+.s1{background:var(--ta)}.s2{background:var(--main)}.s3{background:var(--b);color:var(--dk)}.panel{background:var(--main);color:#fff}.bars i{background:var(--a)}.bars i:nth-child(even){background:#fff}
+.s4{background:var(--a);color:var(--on-a)}.s5{background:var(--tb)}.s6{background:var(--main)}
+.cart b{background:var(--pop);color:var(--on-pop)}.d1{background:var(--pop)}.d3{background:var(--b)}
+.cur path{fill:var(--dk)}.m2 span{background:linear-gradient(140deg,var(--a) 50%,var(--b) 50%)}.flip{background:var(--dk)}
+.c0{background:var(--main)}.c0 .chrome{background:var(--dk)}.c0 .btn{background:var(--pop);color:var(--on-pop)}.c0 .btn:hover{color:#fff}.c0 .btn::before{background:var(--dk)}.c1{background:var(--ta)}
+.card{background:var(--tb)}.card:nth-child(even){background:var(--ta)}.ct .soon{background:var(--b);color:var(--dk)}
+@media(hover:hover){a.card:hover{background:var(--main)}a.card:hover p{color:#e8eefb}}
+#stepList::before{background:var(--tb)}#stepList::after{background:linear-gradient(var(--main),var(--pop))}#stepList h3{color:color-mix(in srgb,var(--dk) 38%,#fff)}
+#stepList li.on::before{box-shadow:0 0 0 5px #fff,0 0 0 7px var(--pop)}
+.cta-end{background:var(--a);color:var(--on-a)}.cta-end h2{color:var(--on-a)}.dome{background:var(--main);top:64%}.btn.white{background:var(--main);color:#fff}
+footer{background:var(--dk);}.social a:hover{color:var(--a)}

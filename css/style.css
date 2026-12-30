@@ -221,5 +221,6 @@ footer{background:var(--navy);color:#fff;padding:44px 0 26px;overflow:clip}
  .cta-end{padding-top:90px}
 }
 /* مسافة أكبر بين سطور العنوان العربي عشان الشدة متلزقش في السطر اللي فوق */
-@media(max-width:900px){[lang=ar] h1{line-height:1.85}}
+[lang=ar] h1{line-height:1.85}
+[lang=ar] h2{line-height:1.7}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .late,.js [data-split] .w>span,.js .card,.js .ghead>*,.js .client .ctext>*{opacity:1!important;transform:none!important;translate:none!important}.top{clip-path:none}.edge{display:none}.drop{display:none}.cart b span:first-child{opacity:1}}

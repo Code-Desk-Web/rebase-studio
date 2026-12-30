@@ -220,4 +220,6 @@ footer{background:var(--navy);color:#fff;padding:44px 0 26px;overflow:clip}
  .steps{padding:110px 0 90px}#stepList li{grid-template-columns:minmax(0,1fr);padding-block:18px;padding-inline:44px 0}#stepList li::before{top:20px}#stepList p{font-size:14px}
  .cta-end{padding-top:90px}
 }
+/* مسافة أكبر بين سطور العنوان العربي عشان الشدة متلزقش في السطر اللي فوق */
+@media(max-width:900px){[lang=ar] h1{line-height:1.85}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .late,.js [data-split] .w>span,.js .card,.js .ghead>*,.js .client .ctext>*{opacity:1!important;transform:none!important;translate:none!important}.top{clip-path:none}.edge{display:none}.drop{display:none}.cart b span:first-child{opacity:1}}
